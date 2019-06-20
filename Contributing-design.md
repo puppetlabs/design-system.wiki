@@ -51,7 +51,7 @@ Most components eventually become symbols that become part of the Sketch library
 ### UI states
 UI states, such as hover or focus, should be created as separate symbols. This allows them to be easily swapped out. 
 * Additional states should be instances of the base symbol with overrides applied. 
-`**Example**: When creating the hover state for a button, place the default button symbol in the Hover symbols artboard. Use an override to change the appropriate colors. In the symbol menu, lock your overrides to prevent accidental changes by other designers.`
+**Example**: When creating the hover state for a button, place the default button symbol in the Hover symbols artboard. Use an override to change the appropriate colors. In the symbol menu, lock your overrides to prevent accidental changes by other designers.
 
 ### Acceptance checklist:
 * Has it been made a symbol?
