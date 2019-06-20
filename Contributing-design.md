@@ -1,5 +1,5 @@
 # Overview
-Setting a standard for design contribution is critical to the success of the design system. By providing an objective mechanism for designing and editing components we both ensure consistency and enable engineering to build things faster.
+Setting a standard for design contribution is critical to the success of the design system. By providing an objective mechanism for approving designs we both ensure consistency and enable engineering to build things faster.
 
 ## What belongs?
 Design contributions for PDS are intended to be readily adopted into existing products and pages. They should be agnostic by default, with options for customization well specified for shared use.
