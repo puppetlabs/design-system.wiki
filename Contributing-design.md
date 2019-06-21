@@ -12,6 +12,7 @@ Practically speaking this process will not always be neat and linear, but in gen
 4. Submit the design for review
 5. Handoff the design to engineering
 
+It is expected that the designer will work closely with engineers and collaborate together to cross the finish line.
 
 ### Identifying needs
 Any designer can flag a component for inclusion in the design system. This is done through a variety of channels such as:
