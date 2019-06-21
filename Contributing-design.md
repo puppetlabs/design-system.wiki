@@ -65,10 +65,10 @@ Consider all of the following:
 * **Accessibility**: Must meet WCAG 2.0 guidelines for AA
 
 ## Layers
-**Organization**: Layers are organized visually, left to right and top to bottom.
-**Naming**: Rename layers to match the needs of symbol overrides. eg. Text layers in a form input are individually named "Label", "Input text", and "Placeholder". A name of "Background" is useful, where as "Rectangle" is not.
-**Hints**: Layer names may include hints to guide the user, such as ‘initital state’ or ‘do not resize’
-**Groups**: Group layers together for easier selection and manipulation. Grouping also directly impact how scaling behaves.
+* **Organization**: Layers are organized visually, left to right and top to bottom.
+* **Naming**: Rename layers to match the needs of symbol overrides. eg. Text layers in a form input are individually named "Label", "Input text", and "Placeholder". A name of "Background" is useful, where as "Rectangle" is not.
+* **Hints**: Layer names may include hints to guide the user, such as ‘initital state’ or ‘do not resize’
+* **Groups**: Group layers together for easier selection and manipulation. Grouping also directly impact how scaling behaves.
 
 ## Symbols
 Most components eventually become symbols that become part of the Sketch library. 
