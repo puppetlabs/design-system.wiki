@@ -18,7 +18,8 @@ It is expected that the designer will work closely with engineers and collaborat
 Any designer can flag a component for inclusion in the design system. This is done through a variety of channels such as:
 - A design is provided for a component from the design system backlog or roadmap
 - A component need is identified during the normal workflow within a product team and intentionally designed for PDS inclusion
-- The component is already in use within an existing product and is considered useful for others
+- The component is already in use within an existing product and is volunteered to be made available for others
+- A component from one team is requested for use by one or more other teams
 - A specific request has been made to the PDS team and made part of a sprint
 
 ### Defining components
@@ -28,4 +29,8 @@ Early in the process a designer should work closely with their teams, be it engi
 * Who will use it? Where will it live?
 
 ### Review
-All contributions must be reviewed prior to inclusion. [Full list of requirements](https://github.com/puppetlabs/design-system/wiki/Design-criteria)
+All contributions must be reviewed prior to inclusion. 
+
+Reviews consist of representatives from each product team with final decisions belonging to the design system leads. 
+
+[Full list of requirements](https://github.com/puppetlabs/design-system/wiki/Design-criteria)
