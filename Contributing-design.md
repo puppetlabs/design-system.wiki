@@ -15,18 +15,20 @@ Practically speaking this process will not always be neat and linear, but in gen
 It is expected that the designer will work closely with engineers and collaborate together to cross the finish line.
 
 ### Identifying needs
-Any designer can flag a component for inclusion in the design system. This is done through a variety of channels such as:
-- A design is provided for a component from the design system backlog or roadmap
-- A component need is identified during the normal workflow within a product team and intentionally designed for PDS inclusion
-- The component is already in use within an existing product and is volunteered to be made available for others
-- A component from one team is requested for use by one or more other teams
-- A specific request has been made to the PDS team and made part of a sprint
+While anyone can request updated or new components for the system, it is the responsibility of the PDS Leads and Representatives to ensure that these needs are captured and brought to attention. 
+
+This is done through a variety of channels such as:
+- A component from the design system is selected from the backlog or roadmap by the PDS team
+- A component need is identified during the normal workflow within a product team and intentionally designed for PDS inclusion. This would be communicated by that teams rep.
+- The component is already in use within an existing product and is volunteered to be made available for others.
+- A component from one team is requested for use by one or more other teams.
+- A specific request has been made to the PDS team and made part of a sprint.
 
 ### Defining components
-Early in the process a designer should work closely with their teams, be it engineers, pms, or fellow designers, to conceptualize and provide a clear definition for a component. A few things to consider are:
-* What is its role? 
-* Is it unique or is there overlap with existing functionality?
-* Who will use it? Where will it live?
+Early in the process a designer should work closely with their teams, be it engineers, pms, or fellow designers, to conceptualize and provide a clear definition for a component. To maintain a high standard of design and code consistency a new component should be able to clearly articulate its:
+* Role or Purpose - it should fill a gap that can't be met by existing components. Is it unique? 
+* Need - it should provide a benefit to the broader organization (does it unblock a team?) or assist in consistency of customer experience across teams/use-cases (eg. a marketing email sending a user into a product)
+* Audience - who uses this component?
 
 ### Review
 All contributions must be reviewed prior to inclusion. 
