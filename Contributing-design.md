@@ -25,12 +25,12 @@ While anyone can request updated or new components for the system, it is the res
 
 ### Defining components
 Early in the process a designer should work closely with their teams, be it engineers, pms, or fellow designers, to conceptualize and provide a clear definition for a component. To maintain a high standard of design and code consistency a new component should be able to clearly articulate its:
-* Role or Purpose - it should fill a gap that can't be met by existing components. Is it unique? 
-* Benefit - It should provide a benefit to the broader organization (does it unblock a team?), fill a feature requirement, or assist in consistency of customer experience across teams/use-cases (eg. a marketing email sending a user into a product)
-* Audience - Who uses it? Does it affect customers in a meaningful way?
-* Impact - Does it impair or otherwise impact work from existing teams? Does it break an established pattern? How much work would need to be invested for it to be completed?
+* **Role or Purpose** - it should fill a gap that can't be met by existing components. Is it unique? 
+* **Benefit** - It should provide a benefit to the broader organization (does it unblock a team?), fill a feature requirement, or assist in consistency of customer experience across teams/use-cases (eg. a marketing email sending a user into a product)
+* **Audience** - Who uses it? Does it affect customers in a meaningful way?
+* **Impact** - Does it impair or otherwise impact work from existing teams? Does it break an established pattern? How much work would need to be invested for it to be completed?
 
-Understanding these attributes are critical to determining if something should be contributed to the design system.
+Understanding of these attributes is critical to determining if something should be contributed to the design system.
 
 ### Design
 We follow our typical processes for design exploration and refinement. The designer should work closely with their team to share their vision and should be able to break the design down into meaningful milestones for development. 
