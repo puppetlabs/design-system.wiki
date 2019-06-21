@@ -29,7 +29,9 @@ Early in the process a designer should work closely with their teams, be it engi
 ### Review
 All contributions are ultimately reviewed by the PDS leads. Below is a list of requirements, criteria, and suggestions that are considered.
 
+
 ***
+
 
 # Requirements
 It is the responsibility of the designer to ensure all criteria are met for a smooth handoff to development. 
