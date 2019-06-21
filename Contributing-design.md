@@ -2,7 +2,7 @@
 Setting a standard for design contribution is critical to the success of the design system. By providing an objective mechanism for approving designs we both ensure consistency and enable engineering to build things faster. 
 
 ## Process for contribution
-This process is specifically oriented towards the UX team. Engineers have a separate process for code contributions and PRs that run parallel to design. Design contributions for PDS are intended to be readily adopted into existing products and pages. They should be agnostic by default, with options for customization specified for shared use. Their role should be well defined and overlap with existing components should be minimal.
+This process is specifically oriented towards designers. Engineers have a separate process for code contributions and PRs that run parallel to design. Design contributions for PDS are intended to be adopted into existing products and web pages. They should be agnostic by default, with options for customization specified for shared use. Their role should be well defined and overlap with existing components should be minimal.
 
 Practically speaking this process will not always be neat and linear, but in general we:
 
