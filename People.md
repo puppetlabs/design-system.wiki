@@ -4,8 +4,10 @@ Designing, building, and maintaining the design system is a collaborative effort
 These leads are held accountable for the overall success of the program. They are responsible for ensuring healthy collaboration, communicating progress, managing the roadmap, process definition, and final decisions.
 
 **Engineering**: Noah Muldavin
-**Design**: Michael Sigler
+
 **Writing**: Kari Halsted
+
+**Design**: Michael Sigler
 
 ## Representatives
 Providing a unified experience to our audience takes many hands and requires a concerted effort from different teams across Puppet. Reps are responsible for adoption of the design system, communicating their team's needs, raising issues, planning the roadmap, and contributing to the growth and stability of the system. 
