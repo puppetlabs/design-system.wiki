@@ -1,16 +1,45 @@
 # Overview
-Setting a standard for design contribution is critical to the success of the design system. By providing an objective mechanism for approving designs we both ensure consistency and enable engineering to build things faster.
+Setting a standard for design contribution is critical to the success of the design system. By providing an objective mechanism for approving designs we both ensure consistency and enable engineering to build things faster. 
 
-## What belongs?
-Design contributions for PDS are intended to be readily adopted into existing products and pages. They should be agnostic by default, with options for customization well specified for shared use.
+## Process for contribution
+This process is specifically oriented towards the UX team. Engineers have a separate process for code contributions and PRs that run parallel to design. Design contributions for PDS are intended to be readily adopted into existing products and pages. They should be agnostic by default, with options for customization specified for shared use. Their role should be well defined and overlap with existing components should be minimal.
 
-## Tools
-Sketch is our primary design tool. All design elements should be included as Sketch symbols so they can be shared with all users. 
+Practically speaking this process will not always be neat and linear, but in general we:
+
+1. Identify a need
+2. Understand and define the component
+3. Explore and iterate on the design
+4. Submit the design for review
+5. Handoff the design to engineering
+
+
+### Identifying needs
+Any designer can flag a component for inclusion in the design system. This is done through a variety of channels such as:
+- A design is provided for a component from the design system backlog or roadmap
+- A component need is identified during the normal workflow within a product team and intentionally designed for PDS inclusion
+- The component is already in use within an existing product and is considered useful for others
+- A specific request has been made to the PDS team and made part of a sprint
+
+### Defining components
+Early in the process a designer should work closely with their teams, be it engineers, pms, or fellow designers, to conceptualize and provide a clear definition for a component. A few things to consider are:
+* What is its role? 
+* Is it unique or is there overlap with existing functionality?
+* Who will use it? Where will it live?
+
+### Review
+All contributions are ultimately reviewed by the PDS leads. Below is a list of requirements, criteria, and suggestions that are considered.
+
+***
+
+# Requirements
+It is the responsibility of the designer to ensure all criteria are met for a smooth handoff to development. 
+A successful design meets the following criteria:
+1. The component fills a unique role that would be difficult to meet using existing components
+2. Documentation is thorough, and specs have been reviewed and approved by engineering as complete
+3. The design has been reviewed and meets all necessary design criteria
 
 ## Documentation
-In writing out the style guide and providing examples we try to focus on what we want and less on bad examples. Proper documentation is required before anything can be adopted into the system.
-
-**Documentation must be captured in the style guide.**
+It is critical that component are well documented before a component is considered complete and ready to share across Puppet. 
 
 Documentation must include:
 * General description
@@ -22,9 +51,7 @@ Documentation must include:
 * Reference dependencies
 * A change log for improvements or changes
 
-## Creating a component
-Creating components for the system requires careful consideration of the needs of development, as well as considering how it might be utilized by other designers.
-
+## Design criteria
 Consider all of the following:
 * **UI states**: (eg. active, hover, pressed, disabled, focused, loading)
 * **Interaction**: (eg. clicking reveals a menu, typing begins an auto-complete)
@@ -44,7 +71,7 @@ Consider all of the following:
 ## Symbols
 Most components eventually become symbols that become part of the Sketch library. 
 
-### Naming
+### Symbol names
 * Follow existing naming conventions where possible.
 * The name determines where it sits in the symbol menu's order. A forward slash (/) tells Sketch to use a folder structure.
 
@@ -80,7 +107,9 @@ All components should be aligned to our base 4px grid.
 * 16px between discrete elements in a row or column (eg. legend items in a chart)
 * 16px gutter between content containers or cards
 
-## Making updates
+***
+
+# Making updates
 When updating symbols and styles within sketch be aware that removing layers will adversely affect downstream users. For instance if you need to change an existing text layer, do not delete it or replace it with a new layer. This breaks the connection to instances of that symbol in other files. Instead manipulate and adjust the existing layer to meet your needs. The same holds true for nested symbols, vector shapes, etc.
 
 * Do not delete existing layers
