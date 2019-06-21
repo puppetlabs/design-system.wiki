@@ -28,4 +28,4 @@ Early in the process a designer should work closely with their teams, be it engi
 * Who will use it? Where will it live?
 
 ### Review
-All contributions are ultimately reviewed by the PDS leads. Below is a list of requirements, criteria, and suggestions that are considered.
+All contributions are ultimately reviewed by the PDS leads. [Full list of requirements](https://github.com/puppetlabs/design-system/wiki/Design-criteria)
