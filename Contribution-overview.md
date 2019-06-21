@@ -39,10 +39,10 @@ Designers should be purposeful, conscious of decisions that might introduce new 
 
 [Design requirements](https://github.com/puppetlabs/design-system/wiki/Design-criteria)
 
-## Engineering
+### Engineering
 Development of these components requires collaboration between the designer and engineer to ensure smooth implementation. 
 
-(Nathan Ward to provide high level overview of development process with link to code contribution docs)
+> (Nathan Ward to provide high level overview of development process with link to code contribution docs)
 
 ### Review
 All contributions must be reviewed prior to inclusion. Reviews consist of representatives from each product team with final decisions belonging to the design system leads. 
