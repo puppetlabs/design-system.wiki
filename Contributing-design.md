@@ -41,4 +41,5 @@ As implementation and adoption of these designs will impact multiple teams, a hi
 All contributions must be reviewed prior to inclusion. Reviews consist of representatives from each product team with final decisions belonging to the design system leads. 
 
 [Full list of requirements](https://github.com/puppetlabs/design-system/wiki/Design-criteria)
+
 [The people behind the design system](https://github.com/puppetlabs/design-system/wiki/People)
