@@ -30,7 +30,7 @@ Providing a unified experience to our audience takes many hands and requires a c
 
 ### Remediate
 * **UX**: John Murray
-* **Dev**: John Coffee, ?
+* **Dev**: John Coffey, ?
 
 ## Teams
 As the design system evolves and matures some individuals become responsible for the success of individual projects. This helps distribute the work load and reduce burden for any one person.
