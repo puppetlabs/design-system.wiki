@@ -44,6 +44,7 @@ First and foremost all icons should clearly communicate their associated content
 * Avoid being clever unless it clearly increases legibility or delight in a meaningful way (subjective but important)
 * Use a flat, 2-dimensional perspective unless it breaks the visual metaphor
 * Do not use text unless absolutely necessary. If required draw them by hand. eg. currency symbols, text formatting, kpi charts
+* All icons are one color
 
 ### Silhouettes
 Because of the technical nature of Puppet's products, most icons will not have a clear meaning by themselves. Instead the icon primarily provides a distinguishing characteristic to help the user navigate between similar topics or actions. 
@@ -71,13 +72,49 @@ The vast majority of icons do not provide enough information by themselves for a
 * Are aria labels and tooltips in place to provide an explanation in an accessible manner?
 
 ## Naming conventions
+The same name should be used between the Sketch library and the component library. 
+Names should be prioritized in descending order: 
+1. **Object noun** - eg. Diamond, not Quality. Pencil, not Edit.
+2. **Verb**. Describe the action, if the noun would be less clear. - eg. Undo, not Curved-Arrow-Left.
+3. **Metaphor**. When the icon is otherwise obscure. eg. Continuous-delivery, Automation, etc.
 
+### Group icon variations
+Examples: 
+1. caret-down, caret-left, caret-right, caret-up
+2. chart-area, chart-bar, chart-column, etc.
 
-## Exporting
+### Exported names
+Exported SVGs should include a prefix for distinguishing size.
 
-* Flatten
-* Export
-* SVGOptimized
-* Separate svg in repo
-* Is the default icon layer style applied?
-* Is the export preset for svg applied?
+`i-[size in px]-name.svg`
+
+**Example**: i-16-pencil.svg
+
+## Implementation checklist
+
+All icons must meet the following criteria prior to inclusion to the Puppet Design System.
+
+### Symbol
+* Added as a symbol to the library
+* Symbol canvas matches pixel dimensions (16x16, 24x24, etc)
+* Stroke are converted to shapes
+* All shapes are combined and flattened
+* Layer style of `Icon/Base (N600)` is applied
+* Symbol has an export preset of SVG applied, with a prefix of `i-[size]-`
+* Layers are not pinned to the edge or set to a fixed size
+* No inline styles are applied to any layer
+* The symbol name must follow naming criteria, and organized into the symbol folders (eg. Icons/[size]/Name or Icons/16px/Pencil)
+
+### Creative
+* It does not overlap with existing icons - eg. we don't have both a Pencil and an Edit icon.
+* The metaphor is clear and follows our criteria
+* The pixel grid is maintained and all design rules are followed
+* Naming conventions are followed
+* Any exceptions to the rules are accepted
+
+### Technical
+Test that the icon:
+* Scales correctly
+* Accepts style changes
+* Name corresponds with Sketch library and exported svg
+* Is added to documentation
