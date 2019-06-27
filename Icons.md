@@ -22,9 +22,11 @@ Icons should not be scaled up over 24x24. If we need something larger we should 
 ## Pixel grid
 Whole pixels are the smallest, most fundamental, aspect of our canvas for icon creation. All lines and shapes should align to the pixel grid as perfectly as possible. When creating icons it is *very important to utilize pixel preview* so we can see a precise rendering of our icons.
 
+All rules apply to hand-made icons at 8px, 16px, and 24px. 
+
 * Orthogonal (90º) lines should always be on the pixel grid (no subpixels)
 * All strokes should be 2px thick.
-* Provide at least 2px of space between lines whenever possible.
+* Provide at least 2px of space between lines whenever possible. 1px of space is acceptable for 8px icons.
 * Rounded corners, joins, and terminals (unless it reduces legibility of the icon).
 * Icons do not need to take up the entire canvas. Focus instead on legibility and a proper silhouette to communicate individual purpose.
 * The dominant object should be aligned to the middle of the canvas - horizontal and vertical.
@@ -35,7 +37,7 @@ _Image credit: designsystems.com_
 
 The lock's body is dominant and aligned to the center. This also places the keyhole in the center, reinforcing the alignment. The bolt at top is tangential so its perfectly ok for it to not be included in the overall shape's alignment. 
 
-## Visual
+## Creative
 First and foremost all icons should clearly communicate their associated content. They must also reflect the tone and style of Puppet's brand. 
 
 * Always use a common visual metaphor when one is available
@@ -45,6 +47,8 @@ First and foremost all icons should clearly communicate their associated content
 * Use a flat, 2-dimensional perspective unless it breaks the visual metaphor
 * Do not use text unless absolutely necessary. If required draw them by hand. eg. currency symbols, text formatting, kpi charts
 * All icons are one color
+* Avoid complex nesting of shapes and intersecting lines
+* When objects overlap, provide a gap between objects - at least 2px
 
 ### Silhouettes
 Because of the technical nature of Puppet's products, most icons will not have a clear meaning by themselves. Instead the icon primarily provides a distinguishing characteristic to help the user navigate between similar topics or actions. 
@@ -110,7 +114,7 @@ All icons must meet the following criteria prior to inclusion to the Puppet Desi
 * The metaphor is clear and follows our criteria
 * The pixel grid is maintained and all design rules are followed
 * Naming conventions are followed
-* Any exceptions to the rules are accepted
+* Any exceptions to the rules are reviewed and accepted
 
 ### Technical
 Test that the icon:
