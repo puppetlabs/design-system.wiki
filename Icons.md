@@ -5,6 +5,7 @@ Iconography is a crucial part of our visual language. When properly designed and
 Icon design sits squarely within a venn diagram between illustration and product design. Icons provide us a great creative opportunity while they must also clearly communicate their concept. They also have many technical constraints given their small size and the need to be consistent across dozens of icons.
 
 ![Credit: designsystems.com](https://images.ctfassets.net/7jw9uvgmirvi/74BVyk6RfIQGAJuqlhaOGU/7723f354d17f580cd967150dea6ba0e6/1-Venn-Diagram.png)
+
 _Image credit: designsystems.com_
 
 ## Icon construction
@@ -28,9 +29,13 @@ Whole pixels are the smallest, most fundamental, aspect of our canvas for icon c
 * Do not use text.
 * Icons do not need to take up the entire canvas. Focus instead on legibility and a proper silhouette to communicate individual purpose.
 * The dominant object should be aligned to the middle of the canvas - horizontal and vertical.
+
 ![](https://images.ctfassets.net/7jw9uvgmirvi/5SesdMsVfSff3MILXkxNHy/d6d66278754502fb5be0743849cec4a0/09-Optical-Grid-05.png)
-> The lock's body is dominant and aligned to the center. This also places the keyhole in the center, reinforcing the alignment. The bolt at top is tangential so its perfectly ok for it to not be included in the overall shape's alignment. 
+
 _Image credit: designsystems.com_
+
+The lock's body is dominant and aligned to the center. This also places the keyhole in the center, reinforcing the alignment. The bolt at top is tangential so its perfectly ok for it to not be included in the overall shape's alignment. 
+
 
 ## Style & Tone
 First and foremost all icons should clearly communicate their associated content. They must also reflect the tone and style of Puppet's brand. 
