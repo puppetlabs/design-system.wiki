@@ -1,4 +1,4 @@
-## Icons checklist
+## Overview
 
 Iconography is a crucial part of our visual language. When properly designed and implemented they fulfill multiple roles. They help users navigate an interface, emphasize content, provide additional context, and reflect our brand's theme.
 
