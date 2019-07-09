@@ -14,7 +14,7 @@ Providing a unified experience to our audience takes many hands and requires a c
 
 ### CD4PE
 * **UX**: Aaron Mendoza
-* **Dev**: ?
+* **Dev**: Chris Vita
 
 ### Marketing
 * **Design**: Elliot Olson
