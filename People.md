@@ -1,4 +1,6 @@
-Designing, building, and maintaining the design system is a collaborative effort between designers and engineers. Individuals from multiple disciplines and teams act as representatives to ensure needs are met, work is completed, and decisions are made.
+Designing, building, and maintaining the design system is a collaborative effort between designers, engineers, and others. **All Puppet employees are encouraged to contribute** as new use cases come to light and as new great work is done across the company.
+
+There is a lightweight governance structure of individuals from multiple disciplines and teams. These individuals act as representatives to ensure needs are met, work is completed, and decisions are made.
 
 ## Design System Leads
 These leads are held accountable for the overall success of the program. They are responsible for ensuring healthy collaboration, communicating progress, managing the roadmap, process definition, and final decisions.
