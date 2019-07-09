@@ -12,5 +12,8 @@ This initiative is focused on supporting internal customers that include:
 1. **Eng**. Benefit from a well-defined scope and a high standard of consistency.
 1. **Marketing**. Provide a mechanism to express our brand within our products and bridge experiences between product and marketing.
 
-More information such as the vision, success criteria, and risks, can be found in our initiative charter (add link).
+## Ownership
 
+We view the system as an organic effort, owned by those who use it. We expect and hope that additions to the system will come from a wide range of individuals. See [our list of people](https://github.com/puppetlabs/design-system/wiki/People) for a reference on leads and representatives.
+
+More information such as the vision, success criteria, and risks, can be found in our initiative charter (add link).
