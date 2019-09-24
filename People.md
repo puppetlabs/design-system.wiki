@@ -5,7 +5,7 @@ There is a lightweight governance structure of individuals from multiple discipl
 ## Design System Leads
 These leads are held accountable for the overall success of the program. They are responsible for ensuring healthy collaboration, communicating progress, managing the roadmap, process definition, and final decisions.
 
-**Engineering**: Noah Muldavin
+**Engineering**: Nathan Ward
 
 **Writing**: Kari Halsted
 
@@ -24,7 +24,7 @@ Providing a unified experience to our audience takes many hands and requires a c
 
 ### Nebula
 * **UX**: Steven Hasegawa
-* **Dev**: Nathan Ward, Sebastian Prokuski
+* **Dev**: Noah Muldavin, Sebastian Prokuski
 
 ### PE
 * **UX**: JD Welch
@@ -32,7 +32,7 @@ Providing a unified experience to our audience takes many hands and requires a c
 
 ### Remediate
 * **UX**: John Murray
-* **Dev**: John Coffey, ?
+* **Dev**: Andrés Núñez Veiga, John Coffey
 
 ## Teams
 As the design system evolves and matures some individuals become responsible for the success of individual projects. This helps distribute the work load and reduce burden for any one person.
