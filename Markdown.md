@@ -7,4 +7,4 @@ Put up a PR for the design-system repo that follows these guidelines:
 
 | <img src="https://imgs.xkcd.com/comics/git_commit.png" alt="xkcd commic about commit messages"/> |
 | ------------- |
-| <span align="center">Don't do this</span> |
+| <p align="center">Don't do this</p> |
